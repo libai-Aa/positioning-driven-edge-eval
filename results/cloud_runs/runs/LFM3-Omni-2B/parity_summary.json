@@ -1,0 +1,25 @@
+{
+  "text_score": 1.0,
+  "image_score": 0.75,
+  "modality_tax": 0.25,
+  "text_mean_prompt_tokens": 86.2,
+  "image_mean_prompt_tokens": 279.5,
+  "token_inflation_ratio": 3.24,
+  "suite": "parity",
+  "model_meta": {
+    "model_id": "LFM3-Omni-2B",
+    "model_path": "/mnt/workspace/llm-collective/models/vision/LFM3-Omni-2B-Q8_0.gguf",
+    "mmproj": "/mnt/workspace/llm-collective/models/vision/mmproj-LFM3-Omni-2B-Q8_0.gguf",
+    "quant": "Q8_0",
+    "threads": 8,
+    "srv_ctx": 16384,
+    "llm_tensor_params": 1728801600,
+    "mmproj_tensor_params": 474504706,
+    "load_seconds": 30.065,
+    "mem_after_load_mb": {
+      "rss_working_set_mb": 2575.7,
+      "peak_working_set_mb": 2575.7,
+      "peak_commit_mb": 2575.7
+    }
+  }
+}

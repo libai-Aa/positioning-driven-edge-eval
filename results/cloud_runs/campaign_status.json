@@ -1,0 +1,62 @@
+{
+  "LFM3-1.7B": {
+    "rc": 0,
+    "seconds": 415.5,
+    "finished": "2026-12-25 04:17:52"
+  },
+  "MiniCPM5-2B": {
+    "rc": 0,
+    "seconds": 417.7,
+    "finished": "2026-12-25 04:24:50"
+  },
+  "Spark-X2.5-4B": {
+    "rc": 0,
+    "seconds": 981.2,
+    "finished": "2026-12-25 04:41:11"
+  },
+  "NeoHorse-1-4B": {
+    "rc": 0,
+    "seconds": 1133.7,
+    "finished": "2026-12-25 05:00:05"
+  },
+  "LFM3-VL-2B": {
+    "rc": 0,
+    "seconds": 79.4,
+    "finished": "2026-12-25 11:58:40"
+  },
+  "LFM3-Audio-2B": {
+    "rc": 0,
+    "seconds": 62.9,
+    "finished": "2026-12-25 11:59:43"
+  },
+  "LFM3-Omni-2B": {
+    "rc": 0,
+    "seconds": 92.1,
+    "finished": "2026-12-25 12:01:15"
+  },
+  "MiniCPM-V-4_6": {
+    "rc": 0,
+    "seconds": 105.4,
+    "finished": "2026-12-25 12:03:01"
+  },
+  "d1-2B": {
+    "rc": 0,
+    "seconds": 83.4,
+    "finished": "2026-12-25 12:04:24"
+  },
+  "d1-Omni-2B": {
+    "rc": 0,
+    "seconds": 80.2,
+    "finished": "2026-12-25 12:05:44"
+  },
+  "StartLux-4B-Instant": {
+    "rc": 0,
+    "seconds": 152.3,
+    "finished": "2026-12-25 12:08:16"
+  },
+  "StartLux-4B-AutoThink": {
+    "rc": 0,
+    "seconds": 303.6,
+    "finished": "2026-12-25 12:13:20"
+  }
+}

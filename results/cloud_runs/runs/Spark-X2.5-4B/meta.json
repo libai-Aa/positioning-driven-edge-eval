@@ -1,0 +1,17 @@
+{
+  "model_id": "Spark-X2.5-4B",
+  "model_path": "/mnt/workspace/llm-collective/models/text/Spark-X2.5-4B-Q4_K_M.gguf",
+  "quant": "Q4_K_M",
+  "threads": 8,
+  "ctx_native": 1048576,
+  "srv_ctx": 16384,
+  "llama_bin": "/mnt/workspace/llama-bin/llama-b12188",
+  "llm_tensor_params": 4112079360,
+  "load_seconds": 3.012,
+  "mem_after_load_mb": {
+    "rss_working_set_mb": 4829.1,
+    "peak_working_set_mb": 4829.1,
+    "peak_commit_mb": 4829.1
+  },
+  "startup_offload_check": true
+}

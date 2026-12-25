@@ -1,0 +1,21 @@
+{
+  "compute_environment": "ModelScope DSW Notebook free CPU instance (new editor /code/workspace)",
+  "all_inference_location": "ModelScope cloud CPU only; zero model inference performed on the local PC",
+  "cloud_hostname": "dsw-2565372-f8f849f6d-gfpwh",
+  "cpu_model": "Intel(R) Xeon(R) Platinum 8369B CPU @ 2.70GHz",
+  "online_cpus": "0-7 (online vCPU; lscpu reports configured CPUs that are not all online)",
+  "cgroup_cpu_quota": "cpu.cfs_quota_us=800000, cpu.cfs_period_us=100000 => 8.0 CPU cores",
+  "memory_limit_bytes": 30064771072,
+  "ram_total_gib": 28.0,
+  "platform": "Linux-5.10.134-17.3.al8.x86_64-x86_64-with-glibc2.35",
+  "os": "Ubuntu 22.04.5 LTS",
+  "python_version": "3.11.11",
+  "threads_used_per_inference": 8,
+  "thread_pinning": "-t 8 -tb 8; OMP_NUM_THREADS=8",
+  "llama_cpp_version": "version: 0.9.0-dev (build 12188, commit 095668452) built with GNU 11.4.0 for Linux x86_64",
+  "llama_binary_dir": "/mnt/workspace/llama-bin/llama-b12188",
+  "cpu_only_flags": "-ngl 0 --device none -np 1 --jinja --metrics --no-webui --temp 0 (0 GPU layers; CUDA_VISIBLE_DEVICES empty)",
+  "model_weights": "19 GGUF files uploaded from local PC to a private ModelScope repo, downloaded to /mnt/workspace; every present model file was size + 12 MiB fingerprint verified against the local inventory",
+  "startlux_runtime": "official startlux_decide Python package (PYTHONPATH), transformers tokenizer, /v1/systemone; Instant STARTLUX_LLAMACPP_BIDIR=server, AutoThink causal",
+  "note_on_equivalence": "All capability scores, latencies, TTFT, TPS and memory numbers in this report were measured on the ModelScope cloud CPU instance above, not on the local PC. Absolute TPS/TTFT are specific to this 8-vCPU Xeon 8369B instance."
+}

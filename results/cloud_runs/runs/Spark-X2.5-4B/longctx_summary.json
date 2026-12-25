@@ -1,0 +1,40 @@
+{
+  "n": 4,
+  "score": 0.25,
+  "by_length": {
+    "ctx2k": {
+      "n": 2,
+      "score": 0.0,
+      "mean_prompt_tokens": 2509,
+      "mean_ttft_ms": 24702.0,
+      "mean_prefill_tps": 101.8,
+      "max_peak_ws_mb": 6852.5
+    },
+    "ctx6k": {
+      "n": 2,
+      "score": 0.5,
+      "mean_prompt_tokens": 7900,
+      "mean_ttft_ms": 87417.5,
+      "mean_prefill_tps": 90.5,
+      "max_peak_ws_mb": 7551.2
+    }
+  },
+  "suite": "longctx",
+  "model_meta": {
+    "model_id": "Spark-X2.5-4B",
+    "model_path": "/mnt/workspace/llm-collective/models/text/Spark-X2.5-4B-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "threads": 8,
+    "ctx_native": 1048576,
+    "srv_ctx": 16384,
+    "llama_bin": "/mnt/workspace/llama-bin/llama-b12188",
+    "llm_tensor_params": 4112079360,
+    "load_seconds": 3.012,
+    "mem_after_load_mb": {
+      "rss_working_set_mb": 4829.1,
+      "peak_working_set_mb": 4829.1,
+      "peak_commit_mb": 4829.1
+    },
+    "startup_offload_check": true
+  }
+}

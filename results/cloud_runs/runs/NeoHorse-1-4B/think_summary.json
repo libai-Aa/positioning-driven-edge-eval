@@ -1,0 +1,66 @@
+{
+  "by_mode": {
+    "off": {
+      "n": 8,
+      "score": 0.875,
+      "mean_completion_tokens": 276.2,
+      "mean_reasoning_tokens": 0.0,
+      "mean_wall_ms": 17501.6,
+      "truncation_rate": 0.25
+    },
+    "on": {
+      "n": 8,
+      "score": 0.25,
+      "mean_completion_tokens": 587.1,
+      "mean_reasoning_tokens": 545.8,
+      "mean_wall_ms": 36728.5,
+      "truncation_rate": 0.75
+    }
+  },
+  "paired_math": {
+    "mean_diff": -0.8333,
+    "ci95": [
+      -1.0,
+      -0.5
+    ],
+    "n": 6,
+    "significant_5pct": true
+  },
+  "trivial_overthinking": {
+    "mean_reasoning_tokens": 33.5,
+    "items": [
+      {
+        "id": "th_07_trivial",
+        "reasoning_tokens": 34,
+        "pass": true,
+        "content": "2 + 2 equals 4.\n\nAnswer: 4"
+      },
+      {
+        "id": "th_08_trivial",
+        "reasoning_tokens": 33,
+        "pass": true,
+        "content": "chat"
+      }
+    ]
+  },
+  "tokens_on_think_mode": 4608,
+  "correct_on_think_mode": 0,
+  "suite": "think",
+  "model_meta": {
+    "model_id": "NeoHorse-1-4B",
+    "model_path": "/mnt/workspace/llm-collective/models/text/NeoHorse-1-4B-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "threads": 8,
+    "ctx_native": 262144,
+    "srv_ctx": 16384,
+    "llama_bin": "/mnt/workspace/llama-bin/llama-b12188",
+    "llm_tensor_params": 4205751296,
+    "load_seconds": 6.021,
+    "mem_after_load_mb": {
+      "rss_working_set_mb": 4826.2,
+      "peak_working_set_mb": 4826.2,
+      "peak_commit_mb": 4826.2
+    },
+    "startup_offload_check": true
+  }
+}

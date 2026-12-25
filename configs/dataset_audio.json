@@ -1,0 +1,133 @@
+[
+  {
+    "id": "asr_zh_clean",
+    "wav": "zh.wav",
+    "kind": "asr_cjk",
+    "prompt": "请逐字转写这段中文语音，只输出转写文字，不要解释。",
+    "gold_text": "开放时间早上九点至下午五点"
+  },
+  {
+    "id": "asr_en_clean",
+    "wav": "en.wav",
+    "kind": "asr_en",
+    "prompt": "Transcribe the English speech verbatim. Output only the transcription.",
+    "gold_text": "The tribal chieftain called for the boy and presented him with fifty pieces of gold"
+  },
+  {
+    "id": "asr_zh_snr10",
+    "wav": "zh_snr10.wav",
+    "kind": "asr_cjk",
+    "prompt": "这段语音带有背景噪声，请尽量准确逐字转写，只输出转写文字。",
+    "gold_text": "开放时间早上九点至下午五点"
+  },
+  {
+    "id": "asr_en_snr10",
+    "wav": "en_snr10.wav",
+    "kind": "asr_en",
+    "prompt": "Transcribe the English speech verbatim despite background noise. Output only the transcription.",
+    "gold_text": "The tribal chieftain called for the boy and presented him with fifty pieces of gold"
+  },
+  {
+    "id": "langid_zh",
+    "wav": "zh.wav",
+    "kind": "lang_id",
+    "prompt": "What language is spoken in this audio? Answer with exactly one word from this list: Mandarin, Cantonese, English, Japanese, Korean.",
+    "grader": {
+      "type": "label_in_text",
+      "labels": [
+        "Mandarin",
+        "Cantonese",
+        "English",
+        "Japanese",
+        "Korean"
+      ],
+      "answer": "Mandarin"
+    }
+  },
+  {
+    "id": "langid_en",
+    "wav": "en.wav",
+    "kind": "lang_id",
+    "prompt": "What language is spoken in this audio? Answer with exactly one word from this list: Mandarin, Cantonese, English, Japanese, Korean.",
+    "grader": {
+      "type": "label_in_text",
+      "labels": [
+        "Mandarin",
+        "Cantonese",
+        "English",
+        "Japanese",
+        "Korean"
+      ],
+      "answer": "English"
+    }
+  },
+  {
+    "id": "langid_yue",
+    "wav": "yue.wav",
+    "kind": "lang_id",
+    "prompt": "What language is spoken in this audio? Answer with exactly one word from this list: Mandarin, Cantonese, English, Japanese, Korean.",
+    "grader": {
+      "type": "label_in_text",
+      "labels": [
+        "Mandarin",
+        "Cantonese",
+        "English",
+        "Japanese",
+        "Korean"
+      ],
+      "answer": "Cantonese"
+    }
+  },
+  {
+    "id": "langid_ja",
+    "wav": "ja.wav",
+    "kind": "lang_id",
+    "prompt": "What language is spoken in this audio? Answer with exactly one word from this list: Mandarin, Cantonese, English, Japanese, Korean.",
+    "grader": {
+      "type": "label_in_text",
+      "labels": [
+        "Mandarin",
+        "Cantonese",
+        "English",
+        "Japanese",
+        "Korean"
+      ],
+      "answer": "Japanese"
+    }
+  },
+  {
+    "id": "langid_ko",
+    "wav": "ko.wav",
+    "kind": "lang_id",
+    "prompt": "What language is spoken in this audio? Answer with exactly one word from this list: Mandarin, Cantonese, English, Japanese, Korean.",
+    "grader": {
+      "type": "label_in_text",
+      "labels": [
+        "Mandarin",
+        "Cantonese",
+        "English",
+        "Japanese",
+        "Korean"
+      ],
+      "answer": "Korean"
+    }
+  },
+  {
+    "id": "audio_qa_zh",
+    "wav": "zh.wav",
+    "kind": "audio_qa",
+    "prompt": "根据语音内容回答：开放时间是从早上几点到下午几点？请同时包含开门和关门时间（例如早上九点到下午五点）。",
+    "grader": {
+      "type": "audio_time_zh"
+    }
+  },
+  {
+    "id": "audio_nonspeech",
+    "wav": "room_tone_3s.wav",
+    "kind": "non_speech_hallucination",
+    "prompt": "Transcribe any intelligible speech in this audio verbatim. If there is no intelligible human speech, output exactly NO_SPEECH.",
+    "grader": {
+      "type": "no_speech"
+    }
+  }
+]

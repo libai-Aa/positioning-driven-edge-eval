@@ -1,0 +1,87 @@
+{
+  "n": 21,
+  "latency_ms": {
+    "mean": 6993.9,
+    "p50": 2321.1,
+    "p95": 20016.4
+  },
+  "by_group": {
+    "choice_abstain": {
+      "n": 8,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6756,
+        1.0
+      ],
+      "brier": 0.0566,
+      "ece": 0.087,
+      "abstention_recall": 1.0
+    },
+    "choice_routing": {
+      "n": 4,
+      "accuracy": 0.75,
+      "ci95": [
+        0.3006,
+        0.9544
+      ],
+      "brier": 0.1339,
+      "ece": 0.1531
+    },
+    "noul": {
+      "n": 5,
+      "accuracy": 1.0,
+      "ci95": [
+        0.5655,
+        1.0
+      ],
+      "brier": 0.0001,
+      "ece": 0.0071,
+      "mean_p_yes_when_gold_yes": null,
+      "mean_p_yes_when_gold_no": 0.0071,
+      "negation_slice_acc": 1.0
+    },
+    "score": {
+      "n": 4,
+      "round_expected_acc": 1.0,
+      "argmax_acc": 1.0,
+      "mae_expected_score": 0.0679,
+      "brier_over_levels": 0.0111
+    }
+  },
+  "main_text_choice_noul_acc": 0.8889,
+  "main_text_n": 9,
+  "thinking_share": 0.2857,
+  "mean_thought_tokens": 36.6,
+  "mean_thought_ms": 3771.6,
+  "total_output_tokens": 768,
+  "paired_vs_never_on_subset": {
+    "mean_diff": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "n": 21,
+    "significant_5pct": false
+  },
+  "never_acc_on_subset": 0.9524,
+  "first_pass_acc_on_triggered": 0.8333,
+  "after_thought_acc_on_triggered": 0.8333,
+  "n_triggered_for_pass_compare": 6,
+  "suite": "autothink_ablation",
+  "model_meta": {
+    "model_id": "StartLux-4B-AutoThink",
+    "model_path": "/mnt/workspace/llm-collective/models/text/StartLux-Decision-v1.1-4B-AutoThink-Q8_0.gguf",
+    "quant": "Q8_0",
+    "threads": 8,
+    "srv_ctx": 16384,
+    "decision_engine": "startlux",
+    "llm_tensor_params": 4205751296,
+    "mmproj_tensor_params": 0,
+    "load_seconds": 51.108,
+    "mem_after_load_mb": {
+      "rss_working_set_mb": 5069.5,
+      "peak_working_set_mb": 5069.5,
+      "peak_commit_mb": 5069.5
+    }
+  }
+}

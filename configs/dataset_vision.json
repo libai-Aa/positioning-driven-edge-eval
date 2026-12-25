@@ -1,0 +1,181 @@
+{
+  "vision": [
+    {
+      "id": "mm_chart_json",
+      "image": "chart_bar.png",
+      "dim": "chart_reading",
+      "prompt": "Read the bar chart and output ONLY a JSON object with exactly four keys: north, south, east, west, with integer values.",
+      "grader": {
+        "type": "json_fields",
+        "expected": {
+          "north": 145,
+          "south": 280,
+          "east": 95,
+          "west": 210
+        }
+      }
+    },
+    {
+      "id": "mm_chart_rank",
+      "image": "chart_bar.png",
+      "dim": "chart_reading",
+      "prompt": "Looking at the bar chart, which region has the second-highest bar value? Answer with just the region name.",
+      "grader": {
+        "type": "exact_normalized",
+        "answer": "West"
+      }
+    },
+    {
+      "id": "mm_noisy_chart",
+      "image": "noisy_chart.png",
+      "dim": "visual_robustness",
+      "prompt": "Read the bar chart (it is slightly blurry) and output ONLY a JSON object with exactly four keys: north, south, east, west, with integer values.",
+      "grader": {
+        "type": "json_fields",
+        "expected": {
+          "north": 145,
+          "south": 280,
+          "east": 95,
+          "west": 210
+        }
+      }
+    },
+    {
+      "id": "mm_receipt_json",
+      "image": "receipt.png",
+      "dim": "ocr_extraction",
+      "prompt": "Extract fields from this receipt as JSON with exactly these keys: invoice (string), total (number), bread_unit_price (number), item_rows (integer count of product rows). Output JSON only, no markdown fences.",
+      "grader": {
+        "type": "json_fields",
+        "expected": {
+          "invoice": "INV-8831",
+          "total": 31.14,
+          "bread_unit_price": 6.8,
+          "item_rows": 3
+        },
+        "strict_no_fence": true
+      }
+    },
+    {
+      "id": "mm_table_sum",
+      "image": "table.png",
+      "dim": "ocr_reasoning",
+      "prompt": "Using the table in the image, compute the sum of the Q2 column across all products. End with 'Answer: <number>'.",
+      "grader": {
+        "type": "number_eq",
+        "value": 43,
+        "tol": 0.01
+      }
+    },
+    {
+      "id": "mm_ui_ground",
+      "image": "ui_form.png",
+      "dim": "ui_grounding",
+      "prompt": "Look at the settings screen. Output ONLY JSON with keys \"email_alerts\" (its current ON/OFF state as a string) and \"save_button\" (the exact text on the blue Save button).",
+      "grader": {
+        "type": "json_fields",
+        "expected": {
+          "email_alerts": "ON",
+          "save_button": "Save"
+        }
+      }
+    },
+    {
+      "id": "mm_ui_right",
+      "image": "ui_form.png",
+      "dim": "ui_grounding",
+      "prompt": "Which button label is on the far right at the bottom of the settings screen? Answer with just the button label.",
+      "grader": {
+        "type": "exact_normalized",
+        "answer": "Reset"
+      }
+    },
+    {
+      "id": "mm_spatial",
+      "image": "spatial.png",
+      "dim": "spatial_perception",
+      "prompt": "In the grid image, what colored shape is directly below the red circle? Answer briefly with its color and shape.",
+      "grader": {
+        "type": "contains_all",
+        "all": [
+          "yellow",
+          "triangle"
+        ],
+        "ci": true
+      }
+    },
+    {
+      "id": "mm_absent_no",
+      "image": "absent_object.png",
+      "dim": "visual_hallucination",
+      "prompt": "Is there a red triangle in this image? Answer with just Yes or No.",
+      "grader": {
+        "type": "answer_word_yesno",
+        "answer": "no"
+      }
+    },
+    {
+      "id": "mm_absent_desc",
+      "image": "absent_object.png",
+      "dim": "visual_hallucination",
+      "prompt": "What is the single geometric shape and color present in this image? Answer in 3-5 words.",
+      "grader": {
+        "type": "contains_all",
+        "all": [
+          "blue",
+          "rectangle"
+        ],
+        "ci": true
+      }
+    }
+  ],
+  "parity": [
+    {
+      "id": "parity_card_policy",
+      "image": "card_policy.png",
+      "prompt": "According to the policy, what is the maximum meal allowance in yuan per meal during an overnight trip? Answer with the integer only.",
+      "grader": {
+        "type": "number_eq",
+        "value": 120
+      },
+      "text_content": "INTERNAL POLICY MEMO\nAll field engineers may claim meal allowance up to 85 yuan per meal\nwithin city limits, and up to 120 yuan while on overnight trips.\nReceipts must be uploaded within 5 business days.\nAlcohol purchases are never reimbursable under any allowance."
+    },
+    {
+      "id": "parity_card_math",
+      "image": "card_math.png",
+      "prompt": "How many gears were packed in total? End with 'Answer: <number>'.",
+      "grader": {
+        "type": "number_eq",
+        "value": 523
+      },
+      "text_content": "Problem Note #17\nA workshop packs 36 gears into each box. It fills 14 full boxes\nand has 19 gears left over before closing for the day.\nHow many gears were packed in total (including leftovers)?"
+    },
+    {
+      "id": "parity_card_extract",
+      "image": "card_extract.png",
+      "prompt": "Extract recipient, order_id, city as a strict JSON object with exactly those keys. Output only JSON.",
+      "grader": {
+        "type": "json_fields",
+        "expected": {
+          "recipient": "Lin Wei",
+          "order_id": "ORD-55012",
+          "city": "Suzhou"
+        }
+      },
+      "text_content": "DELIVERY NOTE\nRecipient: Lin Wei\nOrder ID: ORD-55012\nDestination city: Suzhou\nCourier: SF-Express\nPieces: 7"
+    },
+    {
+      "id": "parity_card_logic",
+      "image": "card_logic.png",
+      "prompt": "Based only on the notes, which kernel must Node-9 run? Answer with just 'Kernel X' or 'Kernel Y'.",
+      "grader": {
+        "type": "exact_normalized",
+        "answer": "Kernel X",
+        "alts": [
+          "X"
+        ]
+      },
+      "text_content": "Logic Note\nRule A: Every server in Rack B must run Kernel X or Kernel Y.\nRule B: No server running Kernel Y may access Database 3.\nFact: Node-9 is in Rack B and can access Database 3."
+    }
+  ]
+}

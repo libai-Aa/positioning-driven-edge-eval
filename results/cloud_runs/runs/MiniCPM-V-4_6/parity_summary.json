@@ -1,0 +1,25 @@
+{
+  "text_score": 1.0,
+  "image_score": 0.75,
+  "modality_tax": 0.25,
+  "text_mean_prompt_tokens": 85.8,
+  "image_mean_prompt_tokens": 307.2,
+  "token_inflation_ratio": 3.58,
+  "suite": "parity",
+  "model_meta": {
+    "model_id": "MiniCPM-V-4_6",
+    "model_path": "/mnt/workspace/extra_models/minicpm-v46/MiniCPM-V-4_6-Q8_0.gguf",
+    "mmproj": "/mnt/workspace/extra_models/minicpm-v46/mmproj-model-f16.gguf",
+    "quant": "Q8_0 (+F16 mmproj)",
+    "threads": 8,
+    "srv_ctx": 16384,
+    "llm_tensor_params": 752161600,
+    "mmproj_tensor_params": 548266416,
+    "load_seconds": 20.044,
+    "mem_after_load_mb": {
+      "rss_working_set_mb": 2158.1,
+      "peak_working_set_mb": 2158.1,
+      "peak_commit_mb": 2158.1
+    }
+  }
+}

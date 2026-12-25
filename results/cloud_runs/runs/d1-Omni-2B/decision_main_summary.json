@@ -1,0 +1,71 @@
+{
+  "n": 40,
+  "latency_ms": {
+    "mean": 574.0,
+    "p50": 665.8,
+    "p95": 751.4
+  },
+  "by_group": {
+    "choice_abstain": {
+      "n": 8,
+      "accuracy": 1.0,
+      "ci95": [
+        0.6756,
+        1.0
+      ],
+      "brier": 0.0076,
+      "ece": 0.0518,
+      "abstention_recall": 1.0
+    },
+    "choice_routing": {
+      "n": 12,
+      "accuracy": 0.9167,
+      "ci95": [
+        0.6461,
+        0.9851
+      ],
+      "brier": 0.117,
+      "ece": 0.1225
+    },
+    "noul": {
+      "n": 12,
+      "accuracy": 1.0,
+      "ci95": [
+        0.7575,
+        1.0
+      ],
+      "brier": 0.0089,
+      "ece": 0.0789,
+      "mean_p_yes_when_gold_yes": 0.94,
+      "mean_p_yes_when_gold_no": 0.0977,
+      "negation_slice_acc": 1.0
+    },
+    "score": {
+      "n": 8,
+      "round_expected_acc": 0.625,
+      "argmax_acc": 0.875,
+      "mae_expected_score": 0.4611,
+      "brier_over_levels": 0.2711
+    }
+  },
+  "main_text_choice_noul_acc": 0.9583,
+  "main_text_n": 24,
+  "total_output_tokens": 0,
+  "suite": "decision_main",
+  "model_meta": {
+    "model_id": "d1-Omni-2B",
+    "model_path": "/mnt/workspace/llm-collective/models/decision/d1-Omni-2B-Q8_0.gguf",
+    "quant": "Q8_0",
+    "threads": 8,
+    "srv_ctx": 16384,
+    "decision_engine": "llamacpp_systemone",
+    "llm_tensor_params": 1728801600,
+    "mmproj_tensor_params": 304658496,
+    "load_seconds": 29.066,
+    "mem_after_load_mb": {
+      "rss_working_set_mb": 2174.8,
+      "peak_working_set_mb": 2174.8,
+      "peak_commit_mb": 2174.8
+    }
+  }
+}

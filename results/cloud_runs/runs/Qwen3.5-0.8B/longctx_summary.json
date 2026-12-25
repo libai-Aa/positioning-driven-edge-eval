@@ -1,0 +1,40 @@
+{
+  "n": 4,
+  "score": 0.0,
+  "by_length": {
+    "ctx2k": {
+      "n": 2,
+      "score": 0.0,
+      "mean_prompt_tokens": 2502,
+      "mean_ttft_ms": 4221.1,
+      "mean_prefill_tps": 596.6,
+      "max_peak_ws_mb": 3294.9
+    },
+    "ctx6k": {
+      "n": 2,
+      "score": 0.0,
+      "mean_prompt_tokens": 7894,
+      "mean_ttft_ms": 16590.6,
+      "mean_prefill_tps": 477.5,
+      "max_peak_ws_mb": 3538.8
+    }
+  },
+  "suite": "longctx",
+  "model_meta": {
+    "model_id": "Qwen3.5-0.8B",
+    "model_path": "/mnt/workspace/llm-collective/models/text/Qwen3.5-0.8B-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "threads": 8,
+    "ctx_native": 262144,
+    "srv_ctx": 16384,
+    "llama_bin": "/mnt/workspace/llama-bin/llama-b12188",
+    "llm_tensor_params": 752393024,
+    "load_seconds": 2.022,
+    "mem_after_load_mb": {
+      "rss_working_set_mb": 986.4,
+      "peak_working_set_mb": 986.4,
+      "peak_commit_mb": 986.4
+    },
+    "startup_offload_check": true
+  }
+}

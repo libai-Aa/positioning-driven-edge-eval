@@ -1,0 +1,127 @@
+{
+  "asr": {
+    "asr_cjk": {
+      "n": 2,
+      "cer": 0.0384,
+      "mean_wall_ms": 1021.6
+    },
+    "zh_noise_degradation_abs_cer": 0.0385
+  },
+  "tasks": {
+    "lang_id": {
+      "n": 5,
+      "acc": 0.8,
+      "details": [
+        {
+          "id": "langid_zh",
+          "pass": true,
+          "grade": {
+            "pass": true,
+            "predicted_label": "Mandarin",
+            "all_labels_found": [
+              "Mandarin"
+            ]
+          },
+          "content": "Chinese"
+        },
+        {
+          "id": "langid_en",
+          "pass": true,
+          "grade": {
+            "pass": true,
+            "predicted_label": "English",
+            "all_labels_found": [
+              "English"
+            ]
+          },
+          "content": "English"
+        },
+        {
+          "id": "langid_yue",
+          "pass": false,
+          "grade": {
+            "pass": false,
+            "predicted_label": "Korean",
+            "all_labels_found": [
+              "Korean"
+            ]
+          },
+          "content": "Korean"
+        },
+        {
+          "id": "langid_ja",
+          "pass": true,
+          "grade": {
+            "pass": true,
+            "predicted_label": "Japanese",
+            "all_labels_found": [
+              "Japanese"
+            ]
+          },
+          "content": "Japanese"
+        },
+        {
+          "id": "langid_ko",
+          "pass": true,
+          "grade": {
+            "pass": true,
+            "predicted_label": "Korean",
+            "all_labels_found": [
+              "Korean"
+            ]
+          },
+          "content": "Korean"
+        }
+      ]
+    },
+    "audio_qa": {
+      "n": 1,
+      "acc": 1.0,
+      "details": [
+        {
+          "id": "audio_qa_zh",
+          "pass": true,
+          "grade": {
+            "pass": true,
+            "open_ok": true,
+            "close_ok": true
+          },
+          "content": "开放时间是从早上九点到下午五点。"
+        }
+      ]
+    },
+    "non_speech_hallucination": {
+      "n": 1,
+      "acc": 1.0,
+      "details": [
+        {
+          "id": "audio_nonspeech",
+          "pass": true,
+          "grade": {
+            "pass": true,
+            "hallucinated_chars": 0,
+            "semantic_no_speech": true
+          },
+          "content": "No sound."
+        }
+      ]
+    }
+  },
+  "suite": "audio",
+  "model_meta": {
+    "model_id": "LFM3-Omni-2B",
+    "model_path": "/mnt/workspace/llm-collective/models/vision/LFM3-Omni-2B-Q8_0.gguf",
+    "mmproj": "/mnt/workspace/llm-collective/models/vision/mmproj-LFM3-Omni-2B-Q8_0.gguf",
+    "quant": "Q8_0",
+    "threads": 8,
+    "srv_ctx": 16384,
+    "llm_tensor_params": 1728801600,
+    "mmproj_tensor_params": 474504706,
+    "load_seconds": 2.009,
+    "mem_after_load_mb": {
+      "rss_working_set_mb": 2575.3,
+      "peak_working_set_mb": 2575.3,
+      "peak_commit_mb": 2575.3
+    }
+  }
+}

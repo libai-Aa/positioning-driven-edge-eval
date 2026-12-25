@@ -1,0 +1,10 @@
+export LLAMA_BIN_DIR=/mnt/workspace/llama-bin/llama-b12188
+export MODEL_ROOT=/mnt/workspace/llm-collective
+export MODEL_EXTRA_ROOT=/mnt/workspace/extra_models
+export STARTLUX_CFG_ROOT=/mnt/workspace/edge_eval/startlux_configs
+export STARTLUX_REPO=/mnt/workspace/edge_eval/startlux_pkg
+export THREADS=8
+export OMP_NUM_THREADS=8
+export RUNS_DIR=/mnt/workspace/eval_results/runs
+export ANALYZE_OUT_DIR=/mnt/workspace/eval_results
+export PYTHONIOENCODING=utf-8

@@ -1,0 +1,62 @@
+{
+  "D:\\llm-collective\\models\\audio\\LFM3-Audio-2B-Q8_0.gguf": {
+    "size_bytes": 1846236704,
+    "fingerprint_sha256_12m": "916c21909b93b865"
+  },
+  "D:\\llm-collective\\models\\audio\\yue2\\YuE2-3B-Q6_K.gguf": {
+    "size_bytes": 2943331072,
+    "fingerprint_sha256_12m": "779598cb9f825f9d"
+  },
+  "D:\\llm-collective\\models\\decision\\d1-2B-Q8_0.gguf": {
+    "size_bytes": 1846240576,
+    "fingerprint_sha256_12m": "03bdccb9fa61ad08"
+  },
+  "D:\\llm-collective\\models\\decision\\d1-Omni-2B-Q8_0.gguf": {
+    "size_bytes": 1846241184,
+    "fingerprint_sha256_12m": "9d584c5e69bb5156"
+  },
+  "D:\\llm-collective\\models\\draft\\MiniCPM5-2.6B-DSpark.gguf": {
+    "size_bytes": 652730240,
+    "fingerprint_sha256_12m": "f89f59526abaa0e0"
+  },
+  "D:\\llm-collective\\models\\text\\LFM3-1.7B-Q4_K_M.gguf": {
+    "size_bytes": 1099627808,
+    "fingerprint_sha256_12m": "34dcfefe03192291"
+  },
+  "D:\\llm-collective\\models\\text\\MiniCPM5-2B-Q8_0.gguf": {
+    "size_bytes": 2679710688,
+    "fingerprint_sha256_12m": "84c2f8fbc9ad7424"
+  },
+  "D:\\llm-collective\\models\\text\\NeoHorse-1-4B-Q4_K_M.gguf": {
+    "size_bytes": 2708804352,
+    "fingerprint_sha256_12m": "5f02ee3512b545a2"
+  },
+  "D:\\llm-collective\\models\\text\\Qwen3.5-0.8B-Q4_K_M.gguf": {
+    "size_bytes": 532517120,
+    "fingerprint_sha256_12m": "d5d11fb9edc0a951"
+  },
+  "D:\\llm-collective\\models\\text\\Spark-X2.5-4B-Q4_K_M.gguf": {
+    "size_bytes": 2600224352,
+    "fingerprint_sha256_12m": "55e4d6af57ed0516"
+  },
+  "D:\\llm-collective\\models\\text\\StartLux-Decision-v1.1-4B-AutoThink-Q8_0.gguf": {
+    "size_bytes": 4482402752,
+    "fingerprint_sha256_12m": "c2209c9e7f1024fd"
+  },
+  "D:\\llm-collective\\models\\text\\StartLux-Decision-v1.1-4B-Instant-Q8_0.gguf": {
+    "size_bytes": 4482402784,
+    "fingerprint_sha256_12m": "ff7031e41aacbd74"
+  },
+  "D:\\llm-collective\\models\\vision\\LFM3-Omni-2B-Q8_0.gguf": {
+    "size_bytes": 1846240768,
+    "fingerprint_sha256_12m": "5c7193254aed4a54"
+  },
+  "D:\\llm-collective\\models\\vision\\LFM3-VL-2B-Q8_0.gguf": {
+    "size_bytes": 1846238496,
+    "fingerprint_sha256_12m": "095637c043187d47"
+  },
+  "D:\\models\\minicpm-v46\\MiniCPM-V-4_6-Q8_0.gguf": {
+    "size_bytes": 811591616,
+    "fingerprint_sha256_12m": "e3cbec3936e552e3"
+  }
+}

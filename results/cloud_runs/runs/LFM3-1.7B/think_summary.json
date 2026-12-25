@@ -1,0 +1,66 @@
+{
+  "by_mode": {
+    "off": {
+      "n": 8,
+      "score": 0.75,
+      "mean_completion_tokens": 224.6,
+      "mean_reasoning_tokens": 0.4,
+      "mean_wall_ms": 5410.7,
+      "truncation_rate": 0.25
+    },
+    "on": {
+      "n": 8,
+      "score": 0.625,
+      "mean_completion_tokens": 484.5,
+      "mean_reasoning_tokens": 353.0,
+      "mean_wall_ms": 11564.9,
+      "truncation_rate": 0.375
+    }
+  },
+  "paired_math": {
+    "mean_diff": -0.1667,
+    "ci95": [
+      -0.5,
+      0.0
+    ],
+    "n": 6,
+    "significant_5pct": false
+  },
+  "trivial_overthinking": {
+    "mean_reasoning_tokens": 62.5,
+    "items": [
+      {
+        "id": "th_07_trivial",
+        "reasoning_tokens": 84,
+        "pass": true,
+        "content": "2 + 2 equals 4.\n\nAnswer: 4"
+      },
+      {
+        "id": "th_08_trivial",
+        "reasoning_tokens": 41,
+        "pass": true,
+        "content": "chat"
+      }
+    ]
+  },
+  "tokens_on_think_mode": 3734,
+  "correct_on_think_mode": 3,
+  "suite": "think",
+  "model_meta": {
+    "model_id": "LFM3-1.7B",
+    "model_path": "/mnt/workspace/llm-collective/models/text/LFM3-1.7B-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "threads": 8,
+    "ctx_native": 262144,
+    "srv_ctx": 16384,
+    "llama_bin": "/mnt/workspace/llama-bin/llama-b12188",
+    "llm_tensor_params": 1728801600,
+    "load_seconds": 2.009,
+    "mem_after_load_mb": {
+      "rss_working_set_mb": 1995.3,
+      "peak_working_set_mb": 1995.3,
+      "peak_commit_mb": 1995.3
+    },
+    "startup_offload_check": true
+  }
+}

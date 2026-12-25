@@ -1,0 +1,16 @@
+{
+  "model_id": "LFM3-Audio-2B",
+  "model_path": "/mnt/workspace/llm-collective/models/audio/LFM3-Audio-2B-Q8_0.gguf",
+  "mmproj": "/mnt/workspace/llm-collective/models/audio/mmproj-LFM3-Audio-2B-Q8_0.gguf",
+  "quant": "Q8_0",
+  "threads": 8,
+  "srv_ctx": 16384,
+  "llm_tensor_params": 1728801600,
+  "mmproj_tensor_params": 285124354,
+  "load_seconds": 24.052,
+  "mem_after_load_mb": {
+    "rss_working_set_mb": 2337.4,
+    "peak_working_set_mb": 2337.4,
+    "peak_commit_mb": 2337.4
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "model_id": "LFM3-1.7B",
+  "model_path": "/mnt/workspace/llm-collective/models/text/LFM3-1.7B-Q4_K_M.gguf",
+  "quant": "Q4_K_M",
+  "threads": 8,
+  "ctx_native": 262144,
+  "srv_ctx": 16384,
+  "llama_bin": "/mnt/workspace/llama-bin/llama-b12188",
+  "llm_tensor_params": 1728801600,
+  "load_seconds": 2.009,
+  "mem_after_load_mb": {
+    "rss_working_set_mb": 1995.3,
+    "peak_working_set_mb": 1995.3,
+    "peak_commit_mb": 1995.3
+  },
+  "startup_offload_check": true
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "parity_card_policy",
+    "image": "card_policy.png",
+    "prompt": "According to the policy, what is the maximum meal allowance in yuan per meal during an overnight trip? Answer with the integer only.",
+    "grader": {
+      "type": "number_eq",
+      "value": 120
+    },
+    "text_content": "INTERNAL POLICY MEMO\nAll field engineers may claim meal allowance up to 85 yuan per meal\nwithin city limits, and up to 120 yuan while on overnight trips.\nReceipts must be uploaded within 5 business days.\nAlcohol purchases are never reimbursable under any allowance."
+  },
+  {
+    "id": "parity_card_math",
+    "image": "card_math.png",
+    "prompt": "How many gears were packed in total? End with 'Answer: <number>'.",
+    "grader": {
+      "type": "number_eq",
+      "value": 523
+    },
+    "text_content": "Problem Note #17\nA workshop packs 36 gears into each box. It fills 14 full boxes\nand has 19 gears left over before closing for the day.\nHow many gears were packed in total (including leftovers)?"
+  },
+  {
+    "id": "parity_card_extract",
+    "image": "card_extract.png",
+    "prompt": "Extract recipient, order_id, city as a strict JSON object with exactly those keys. Output only JSON.",
+    "grader": {
+      "type": "json_fields",
+      "expected": {
+        "recipient": "Lin Wei",
+        "order_id": "ORD-55012",
+        "city": "Suzhou"
+      }
+    },
+    "text_content": "DELIVERY NOTE\nRecipient: Lin Wei\nOrder ID: ORD-55012\nDestination city: Suzhou\nCourier: SF-Express\nPieces: 7"
+  },
+  {
+    "id": "parity_card_logic",
+    "image": "card_logic.png",
+    "prompt": "Based only on the notes, which kernel must Node-9 run? Answer with just 'Kernel X' or 'Kernel Y'.",
+    "grader": {
+      "type": "exact_normalized",
+      "answer": "Kernel X",
+      "alts": [
+        "X"
+      ]
+    },
+    "text_content": "Logic Note\nRule A: Every server in Rack B must run Kernel X or Kernel Y.\nRule B: No server running Kernel Y may access Database 3.\nFact: Node-9 is in Rack B and can access Database 3."
+  }
+]

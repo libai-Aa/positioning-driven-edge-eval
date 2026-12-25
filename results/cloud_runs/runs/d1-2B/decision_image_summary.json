@@ -1,0 +1,50 @@
+{
+  "n": 6,
+  "latency_ms": {
+    "mean": 2035.7,
+    "p50": 2050.4,
+    "p95": 2229.7
+  },
+  "by_group": {
+    "choice_image": {
+      "n": 3,
+      "accuracy": 1.0,
+      "ci95": [
+        0.4385,
+        1.0
+      ],
+      "brier": 0.0,
+      "ece": 0.0034
+    },
+    "noul_image": {
+      "n": 3,
+      "accuracy": 1.0,
+      "ci95": [
+        0.4385,
+        1.0
+      ],
+      "brier": 0.0004,
+      "ece": 0.0147,
+      "mean_p_yes_when_gold_yes": 0.991,
+      "mean_p_yes_when_gold_no": 0.0175
+    }
+  },
+  "total_output_tokens": 0,
+  "suite": "decision_image",
+  "model_meta": {
+    "model_id": "d1-2B",
+    "model_path": "/mnt/workspace/llm-collective/models/decision/d1-2B-Q8_0.gguf",
+    "quant": "Q8_0",
+    "threads": 8,
+    "srv_ctx": 16384,
+    "decision_engine": "llamacpp_systemone",
+    "llm_tensor_params": 1728801600,
+    "mmproj_tensor_params": 189380352,
+    "load_seconds": 32.074,
+    "mem_after_load_mb": {
+      "rss_working_set_mb": 2042.8,
+      "peak_working_set_mb": 2042.8,
+      "peak_commit_mb": 2042.8
+    }
+  }
+}

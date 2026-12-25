@@ -1,0 +1,46 @@
+{
+  "by_prompt_size": {
+    "t100": {
+      "prompt_tokens_mean": 560,
+      "ttft_ms_mean": 5085.8,
+      "prefill_tps_mean": 108.7,
+      "decode_tps_wall_mean": 16.07,
+      "rss_mb_after": 11756.4,
+      "peak_ws_mb": 11781.5
+    },
+    "t1000": {
+      "prompt_tokens_mean": 971,
+      "ttft_ms_mean": 8650.6,
+      "prefill_tps_mean": 112.3,
+      "decode_tps_wall_mean": 16.09,
+      "rss_mb_after": 11781.5,
+      "peak_ws_mb": 11781.5
+    },
+    "t4000": {
+      "prompt_tokens_mean": 3897,
+      "ttft_ms_mean": 36558.8,
+      "prefill_tps_mean": 106.6,
+      "decode_tps_wall_mean": 14.38,
+      "rss_mb_after": 11781.5,
+      "peak_ws_mb": 11781.5
+    }
+  },
+  "suite": "eff",
+  "model_meta": {
+    "model_id": "NeoHorse-1-4B",
+    "model_path": "/mnt/workspace/llm-collective/models/text/NeoHorse-1-4B-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "threads": 8,
+    "ctx_native": 262144,
+    "srv_ctx": 16384,
+    "llama_bin": "/mnt/workspace/llama-bin/llama-b12188",
+    "llm_tensor_params": 4205751296,
+    "load_seconds": 6.021,
+    "mem_after_load_mb": {
+      "rss_working_set_mb": 4826.2,
+      "peak_working_set_mb": 4826.2,
+      "peak_commit_mb": 4826.2
+    },
+    "startup_offload_check": true
+  }
+}

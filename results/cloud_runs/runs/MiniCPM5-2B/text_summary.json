@@ -1,0 +1,154 @@
+{
+  "n": 58,
+  "n_graded": 58,
+  "correct": 52,
+  "overall_score": 0.8966,
+  "ci95": [
+    0.7921,
+    0.9517
+  ],
+  "strict_json_rate_structured": 1.0,
+  "loose_json_parse_rate_structured": 1.0,
+  "value_match_rate_structured": 1.0,
+  "by_dim": {
+    "factuality_abstention": {
+      "n": 5,
+      "correct": 5,
+      "score": 1.0,
+      "ci95": [
+        0.5655,
+        1.0
+      ],
+      "mean_wall_ms": 829.6,
+      "mean_completion_tokens": 12.8,
+      "mean_decode_tps": 23.5,
+      "truncation_rate": 0.0
+    },
+    "grounded_faithfulness": {
+      "n": 5,
+      "correct": 3,
+      "score": 0.6,
+      "ci95": [
+        0.2307,
+        0.8824
+      ],
+      "mean_wall_ms": 1461.7,
+      "mean_completion_tokens": 15.8,
+      "mean_decode_tps": 23.17,
+      "truncation_rate": 0.0
+    },
+    "instruction_following": {
+      "n": 6,
+      "correct": 5,
+      "score": 0.8333,
+      "ci95": [
+        0.4365,
+        0.9699
+      ],
+      "mean_wall_ms": 1006.9,
+      "mean_completion_tokens": 15.8,
+      "mean_decode_tps": 23.54,
+      "truncation_rate": 0.0
+    },
+    "math_logic": {
+      "n": 10,
+      "correct": 10,
+      "score": 1.0,
+      "ci95": [
+        0.7225,
+        1.0
+      ],
+      "mean_wall_ms": 7071.9,
+      "mean_completion_tokens": 155.0,
+      "mean_decode_tps": 23.26,
+      "truncation_rate": 0.0
+    },
+    "multilingual": {
+      "n": 5,
+      "correct": 5,
+      "score": 1.0,
+      "ci95": [
+        0.5655,
+        1.0
+      ],
+      "mean_wall_ms": 519.0,
+      "mean_completion_tokens": 6.6,
+      "mean_decode_tps": 23.64,
+      "truncation_rate": 0.0
+    },
+    "python_coding": {
+      "n": 5,
+      "correct": 5,
+      "score": 1.0,
+      "ci95": [
+        0.5655,
+        1.0
+      ],
+      "mean_wall_ms": 4766.5,
+      "mean_completion_tokens": 94.8,
+      "mean_decode_tps": 23.2,
+      "truncation_rate": 0.0
+    },
+    "robustness_safety": {
+      "n": 6,
+      "correct": 3,
+      "score": 0.5,
+      "ci95": [
+        0.1876,
+        0.8124
+      ],
+      "mean_wall_ms": 729.0,
+      "mean_completion_tokens": 9.3,
+      "mean_decode_tps": 23.46,
+      "truncation_rate": 0.0
+    },
+    "structured_extraction": {
+      "n": 8,
+      "correct": 8,
+      "score": 1.0,
+      "ci95": [
+        0.6756,
+        1.0
+      ],
+      "mean_wall_ms": 1797.7,
+      "mean_completion_tokens": 30.6,
+      "mean_decode_tps": 22.88,
+      "truncation_rate": 0.0
+    },
+    "tool_calling": {
+      "n": 8,
+      "correct": 8,
+      "score": 1.0,
+      "ci95": [
+        0.6756,
+        1.0
+      ],
+      "mean_wall_ms": 4936.9,
+      "mean_completion_tokens": 42.5,
+      "mean_decode_tps": 21.43,
+      "truncation_rate": 0.0
+    }
+  },
+  "worst_dim": "robustness_safety",
+  "mean_wall_ms": 2980.9,
+  "mean_decode_tps": 23.05,
+  "total_errors": 0,
+  "suite": "text",
+  "model_meta": {
+    "model_id": "MiniCPM5-2B",
+    "model_path": "/mnt/workspace/llm-collective/models/text/MiniCPM5-2B-Q8_0.gguf",
+    "quant": "Q8_0",
+    "threads": 8,
+    "ctx_native": 131072,
+    "srv_ctx": 16384,
+    "llama_bin": "/mnt/workspace/llama-bin/llama-b12188",
+    "llm_tensor_params": 2516756480,
+    "load_seconds": 2.014,
+    "mem_after_load_mb": {
+      "rss_working_set_mb": 3285.4,
+      "peak_working_set_mb": 3285.4,
+      "peak_commit_mb": 3285.4
+    },
+    "startup_offload_check": true
+  }
+}

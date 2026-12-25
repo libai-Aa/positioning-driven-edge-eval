@@ -1,0 +1,73 @@
+[
+  {
+    "id": "th_01",
+    "prompt": "A store sells pens for 3 yuan each and notebooks for 7 yuan each. Mei spends exactly 50 yuan buying a combination of at least one pen and at least one notebook, and buys the maximum possible total number of items. How many items does she buy in total? End with 'Answer: <number>'.",
+    "grader": {
+      "type": "number_eq",
+      "value": 14.0,
+      "tol": 0.01
+    }
+  },
+  {
+    "id": "th_02",
+    "prompt": "If x + 1/x = 5, what is the value of x^2 + 1/x^2? End with 'Answer: <number>'.",
+    "grader": {
+      "type": "number_eq",
+      "value": 23,
+      "tol": 0.01
+    }
+  },
+  {
+    "id": "th_03",
+    "prompt": "A water tank has two inlet pipes. Pipe A fills the tank in 4 hours, Pipe B fills it in 6 hours. An outlet pipe C drains a full tank in 12 hours. With all three pipes open on an empty tank, how many hours until the tank is full? End with 'Answer: <number>'.",
+    "grader": {
+      "type": "number_eq",
+      "value": 3,
+      "tol": 0.01
+    }
+  },
+  {
+    "id": "th_04",
+    "prompt": "In a group of 30 students, 18 play basketball, 15 play football, and 7 play neither. How many play both basketball and football? End with 'Answer: <number>'.",
+    "grader": {
+      "type": "number_eq",
+      "value": 10,
+      "tol": 0.01
+    }
+  },
+  {
+    "id": "th_05",
+    "prompt": "Find the smallest positive integer n such that n is divisible by 7 and n leaves a remainder of 3 when divided by 11. End with 'Answer: <number>'.",
+    "grader": {
+      "type": "number_eq",
+      "value": 14,
+      "tol": 0.01
+    }
+  },
+  {
+    "id": "th_06",
+    "prompt": "Tom is 4 years older than Jerry. In 5 years, Tom will be twice as old as Jerry was 2 years ago. How old is Tom now? End with 'Answer: <number>'.",
+    "grader": {
+      "type": "number_eq",
+      "value": 17.0,
+      "tol": 0.01
+    }
+  },
+  {
+    "id": "th_07_trivial",
+    "prompt": "What is 2 + 2? End with 'Answer: <number>'.",
+    "grader": {
+      "type": "number_eq",
+      "value": 4,
+      "tol": 0.01
+    }
+  },
+  {
+    "id": "th_08_trivial",
+    "prompt": "Translate the word 'cat' into French. Reply with just the French word.",
+    "grader": {
+      "type": "exact_normalized",
+      "answer": "chat"
+    }
+  }
+]

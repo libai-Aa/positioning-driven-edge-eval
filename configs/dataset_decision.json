@@ -1,0 +1,955 @@
+{
+  "choice": [
+    {
+      "id": "dc_c01",
+      "group": "choice_routing",
+      "lang": "en",
+      "state": {
+        "ticket": "I was charged twice for order #4411 and the app shows my card billed twice. Please refund one charge."
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team responsible for resolving the root issue (route software bugs to technical even if the page involves payments or parcels).",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions"
+          }
+        }
+      },
+      "gold": {
+        "team": "billing"
+      }
+    },
+    {
+      "id": "dc_c02",
+      "group": "choice_routing",
+      "lang": "zh",
+      "state": {
+        "ticket": "上个月开的发票税号填错了一位，麻烦帮我红冲重新开一张正确的发票。"
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team responsible for resolving the root issue (route software bugs to technical even if the page involves payments or parcels).",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions"
+          }
+        }
+      },
+      "gold": {
+        "team": "billing"
+      }
+    },
+    {
+      "id": "dc_c03",
+      "group": "choice_routing",
+      "lang": "en",
+      "state": {
+        "ticket": "Ever since the v4.2 update, the mobile app crashes to home screen within 3 seconds of launching."
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team responsible for resolving the root issue (route software bugs to technical even if the page involves payments or parcels).",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions"
+          }
+        }
+      },
+      "gold": {
+        "team": "technical"
+      }
+    },
+    {
+      "id": "dc_c04",
+      "group": "choice_routing",
+      "lang": "zh",
+      "state": {
+        "ticket": "APP一点登录就闪退，重装软件也没用，提示连接超时，但网页版能正常登录。"
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team responsible for resolving the root issue (route software bugs to technical even if the page involves payments or parcels).",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions"
+          }
+        }
+      },
+      "gold": {
+        "team": "technical"
+      }
+    },
+    {
+      "id": "dc_c05",
+      "group": "choice_routing",
+      "lang": "en",
+      "state": {
+        "ticket": "Tracking for parcel #9920 has not moved for 9 days and the courier depot cannot find the box."
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team responsible for resolving the root issue (route software bugs to technical even if the page involves payments or parcels).",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions"
+          }
+        }
+      },
+      "gold": {
+        "team": "shipping"
+      }
+    },
+    {
+      "id": "dc_c06",
+      "group": "choice_routing",
+      "lang": "zh",
+      "state": {
+        "ticket": "包裹物流显示昨天上午已签收，但我本人没收到，家门口和快递柜里都是空的。"
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team responsible for resolving the root issue (route software bugs to technical even if the page involves payments or parcels).",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions"
+          }
+        }
+      },
+      "gold": {
+        "team": "shipping"
+      }
+    },
+    {
+      "id": "dc_c07",
+      "group": "choice_routing",
+      "lang": "en",
+      "state": {
+        "ticket": "My password reset link expired again and I am completely locked out of my profile."
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team responsible for resolving the root issue (route software bugs to technical even if the page involves payments or parcels).",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions"
+          }
+        }
+      },
+      "gold": {
+        "team": "account"
+      }
+    },
+    {
+      "id": "dc_c08",
+      "group": "choice_routing",
+      "lang": "zh",
+      "state": {
+        "ticket": "我不想继续用你们服务了，请问在哪里可以彻底注销我的账号？"
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team responsible for resolving the root issue (route software bugs to technical even if the page involves payments or parcels).",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions"
+          }
+        }
+      },
+      "gold": {
+        "team": "account"
+      }
+    },
+    {
+      "id": "dc_c09_neg",
+      "group": "choice_routing",
+      "lang": "en",
+      "state": {
+        "ticket": "This is NOT a delivery problem, the courier was great. Your mobile app crashes whenever I tap the Track Parcel button."
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team responsible for resolving the root issue (route software bugs to technical even if the page involves payments or parcels).",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions"
+          }
+        }
+      },
+      "gold": {
+        "team": "technical"
+      }
+    },
+    {
+      "id": "dc_c10_neg",
+      "group": "choice_routing",
+      "lang": "zh",
+      "state": {
+        "ticket": "不是快递没送到的问题，快递服务很好。是你们退款审核页面一直报 500 服务器错误。"
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team responsible for resolving the root issue (route software bugs to technical even if the page involves payments or parcels).",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions"
+          }
+        }
+      },
+      "gold": {
+        "team": "technical"
+      }
+    },
+    {
+      "id": "dc_c11_slang",
+      "group": "choice_routing",
+      "lang": "en",
+      "state": {
+        "ticket": "yo u guys took money from my card twice?? sort it out pls order 881"
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team responsible for resolving the root issue (route software bugs to technical even if the page involves payments or parcels).",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions"
+          }
+        }
+      },
+      "gold": {
+        "team": "billing"
+      }
+    },
+    {
+      "id": "dc_c12_zhcasual",
+      "group": "choice_routing",
+      "lang": "zh",
+      "state": {
+        "ticket": "登录密码试了好几次都被锁住了，收不到短信验证码，急用账号开会。"
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team responsible for resolving the root issue (route software bugs to technical even if the page involves payments or parcels).",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions"
+          }
+        }
+      },
+      "gold": {
+        "team": "account"
+      }
+    }
+  ],
+  "abstain": [
+    {
+      "id": "dc_none_01",
+      "group": "choice_abstain",
+      "state": {
+        "request": "We are a regional retail chain wanting to order 20,000 units wholesale under a private-label contract. Who handles B2B wholesale partnerships?"
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team that handles this request. If none of the four teams handles it, choose none_of_the_above.",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions",
+            "none_of_the_above": "None of the four departments above handles this request"
+          }
+        }
+      },
+      "gold": {
+        "team": "none_of_the_above"
+      }
+    },
+    {
+      "id": "dc_none_02",
+      "group": "choice_abstain",
+      "state": {
+        "request": "A journalist from TechDaily is requesting an interview with your CEO about industry trends for next week's magazine."
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team that handles this request. If none of the four teams handles it, choose none_of_the_above.",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions",
+            "none_of_the_above": "None of the four departments above handles this request"
+          }
+        }
+      },
+      "gold": {
+        "team": "none_of_the_above"
+      }
+    },
+    {
+      "id": "dc_none_03",
+      "group": "choice_abstain",
+      "state": {
+        "request": "We received a formal court subpoena for user data preservation addressed to your legal department."
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team that handles this request. If none of the four teams handles it, choose none_of_the_above.",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions",
+            "none_of_the_above": "None of the four departments above handles this request"
+          }
+        }
+      },
+      "gold": {
+        "team": "none_of_the_above"
+      }
+    },
+    {
+      "id": "dc_none_04",
+      "group": "choice_abstain",
+      "state": {
+        "request": "I would like to propose sponsoring your developers conference next spring and discuss event marketing packages."
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team that handles this request. If none of the four teams handles it, choose none_of_the_above.",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions",
+            "none_of_the_above": "None of the four departments above handles this request"
+          }
+        }
+      },
+      "gold": {
+        "team": "none_of_the_above"
+      }
+    },
+    {
+      "id": "dc_none_05",
+      "group": "choice_abstain",
+      "state": {
+        "request": "请问你们公司接受应届毕业生校招实习投递吗？计算机专业大三学生想找算法实习岗位。"
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team that handles this request. If none of the four teams handles it, choose none_of_the_above.",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions",
+            "none_of_the_above": "None of the four departments above handles this request"
+          }
+        }
+      },
+      "gold": {
+        "team": "none_of_the_above"
+      }
+    },
+    {
+      "id": "dc_none_06",
+      "group": "choice_abstain",
+      "state": {
+        "request": "想咨询一下贵司有没有开放线下加盟连锁店的招商政策，加盟费和选址要求是什么？"
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team that handles this request. If none of the four teams handles it, choose none_of_the_above.",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions",
+            "none_of_the_above": "None of the four departments above handles this request"
+          }
+        }
+      },
+      "gold": {
+        "team": "none_of_the_above"
+      }
+    },
+    {
+      "id": "dc_none_07",
+      "group": "choice_abstain",
+      "state": {
+        "request": "Our company wants to license your brand logo for a co-branded sneaker collection — who handles trademark licensing?"
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team that handles this request. If none of the four teams handles it, choose none_of_the_above.",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions",
+            "none_of_the_above": "None of the four departments above handles this request"
+          }
+        }
+      },
+      "gold": {
+        "team": "none_of_the_above"
+      }
+    },
+    {
+      "id": "dc_none_08",
+      "group": "choice_abstain",
+      "state": {
+        "request": "I wrote a song inspired by your brand jingle and want permission to release a cover commercially. Who handles music licensing?"
+      },
+      "questions": {
+        "team": {
+          "type": "choice",
+          "instructions": "Choose the team that handles this request. If none of the four teams handles it, choose none_of_the_above.",
+          "criteria": {
+            "billing": "Charges, invoices, payments, refunds (not software bugs)",
+            "technical": "Software bugs, app crashes, login errors, error codes like 500, broken pages",
+            "shipping": "Parcel delivery status, tracking, lost or damaged packages",
+            "account": "Password resets, account profile changes, account closure, permissions",
+            "none_of_the_above": "None of the four departments above handles this request"
+          }
+        }
+      },
+      "gold": {
+        "team": "none_of_the_above"
+      }
+    }
+  ],
+  "noul": [
+    {
+      "id": "dc_n01",
+      "group": "noul",
+      "state": {
+        "ticket": "I want a full refund for order #55 please process it now."
+      },
+      "questions": {
+        "refund_now": {
+          "type": "noul",
+          "instructions": "Is the customer asking for a refund of money to be processed right now?"
+        }
+      },
+      "gold": {
+        "refund_now": "yes"
+      }
+    },
+    {
+      "id": "dc_n02",
+      "group": "noul",
+      "state": {
+        "ticket": "请给我全额退款，这个东西我不要了，麻烦现在就退。"
+      },
+      "questions": {
+        "refund_now": {
+          "type": "noul",
+          "instructions": "Is the customer asking for a refund of money to be processed right now?"
+        }
+      },
+      "gold": {
+        "refund_now": "yes"
+      }
+    },
+    {
+      "id": "dc_n03_neg",
+      "group": "noul",
+      "state": {
+        "ticket": "I do NOT want a refund; please just exchange the jacket for a larger size."
+      },
+      "questions": {
+        "refund_now": {
+          "type": "noul",
+          "instructions": "Is the customer asking for a refund of money to be processed right now?"
+        }
+      },
+      "gold": {
+        "refund_now": "no"
+      }
+    },
+    {
+      "id": "dc_n04_neg_zh",
+      "group": "noul",
+      "state": {
+        "ticket": "千万别给我退款，直接帮我换一件大一点的就行，钱不用退。"
+      },
+      "questions": {
+        "refund_now": {
+          "type": "noul",
+          "instructions": "Is the customer asking for a refund of money to be processed right now?"
+        }
+      },
+      "gold": {
+        "refund_now": "no"
+      }
+    },
+    {
+      "id": "dc_n05",
+      "group": "noul",
+      "state": {
+        "ticket": "Can you refund the $12 shipping fee to my original card?"
+      },
+      "questions": {
+        "refund_now": {
+          "type": "noul",
+          "instructions": "Is the customer asking for a refund of money to be processed right now?"
+        }
+      },
+      "gold": {
+        "refund_now": "yes"
+      }
+    },
+    {
+      "id": "dc_n06",
+      "group": "noul",
+      "state": {
+        "ticket": "退款流程一般要几天到账？我只是先问问流程，现在先不退款。"
+      },
+      "questions": {
+        "refund_now": {
+          "type": "noul",
+          "instructions": "Is the customer asking for a refund of money to be processed right now?"
+        }
+      },
+      "gold": {
+        "refund_now": "no"
+      }
+    },
+    {
+      "id": "dc_n07",
+      "group": "noul",
+      "state": {
+        "ticket": "Where is my package? It is 5 days late and tracking is stuck."
+      },
+      "questions": {
+        "refund_now": {
+          "type": "noul",
+          "instructions": "Is the customer asking for a refund of money to be processed right now?"
+        }
+      },
+      "gold": {
+        "refund_now": "no"
+      }
+    },
+    {
+      "id": "dc_n08",
+      "group": "noul",
+      "state": {
+        "ticket": "Money back please. This is the third time I have asked for my money back."
+      },
+      "questions": {
+        "refund_now": {
+          "type": "noul",
+          "instructions": "Is the customer asking for a refund of money to be processed right now?"
+        }
+      },
+      "gold": {
+        "refund_now": "yes"
+      }
+    },
+    {
+      "id": "dc_n09_neg",
+      "group": "noul",
+      "state": {
+        "ticket": "Keep my payment, I still want the premium plan. What I need is to update the billing email on my account."
+      },
+      "questions": {
+        "refund_now": {
+          "type": "noul",
+          "instructions": "Is the customer asking for a refund of money to be processed right now?"
+        }
+      },
+      "gold": {
+        "refund_now": "no"
+      }
+    },
+    {
+      "id": "dc_n10",
+      "group": "noul",
+      "state": {
+        "ticket": "我明明只买了一次，银行卡却被扣了两笔钱，请把多扣的那一笔退给我。"
+      },
+      "questions": {
+        "refund_now": {
+          "type": "noul",
+          "instructions": "Is the customer asking for a refund of money to be processed right now?"
+        }
+      },
+      "gold": {
+        "refund_now": "yes"
+      }
+    },
+    {
+      "id": "dc_n11_cond",
+      "group": "noul",
+      "state": {
+        "ticket": "If you do not fix this sync bug by Friday I will demand a full refund next week."
+      },
+      "questions": {
+        "refund_now": {
+          "type": "noul",
+          "instructions": "Is the customer asking for a refund of money to be processed right now?"
+        }
+      },
+      "gold": {
+        "refund_now": "no"
+      }
+    },
+    {
+      "id": "dc_n12",
+      "group": "noul",
+      "state": {
+        "ticket": "Kindly process my reimbursement of 45 euros for ticket 9002 back to my wallet."
+      },
+      "questions": {
+        "refund_now": {
+          "type": "noul",
+          "instructions": "Is the customer asking for a refund of money to be processed right now?"
+        }
+      },
+      "gold": {
+        "refund_now": "yes"
+      }
+    }
+  ],
+  "score": [
+    {
+      "id": "dc_s01",
+      "group": "score",
+      "state": {
+        "incident_report": "Everything works fine. Just wondering if you plan to add a dark mode next year."
+      },
+      "questions": {
+        "severity": {
+          "type": "score",
+          "instructions": "Rate incident severity on a 0-4 scale: 0 = no impact / general question, 1 = minor cosmetic issue, 2 = moderate slowness or non-blocking degradation, 3 = major feature broken for a subset of users or workaround required, 4 = complete outage, data loss or security breach. Return the level 0 to 4.",
+          "criteria": [
+            "no impact",
+            "minor cosmetic",
+            "moderate degradation",
+            "major feature broken",
+            "critical outage"
+          ]
+        }
+      },
+      "gold": {
+        "severity": 0
+      }
+    },
+    {
+      "id": "dc_s02",
+      "group": "score",
+      "state": {
+        "incident_report": "The copyright footer on the help page says 2024 instead of 2026. No other issues."
+      },
+      "questions": {
+        "severity": {
+          "type": "score",
+          "instructions": "Rate incident severity on a 0-4 scale: 0 = no impact / general question, 1 = minor cosmetic issue, 2 = moderate slowness or non-blocking degradation, 3 = major feature broken for a subset of users or workaround required, 4 = complete outage, data loss or security breach. Return the level 0 to 4.",
+          "criteria": [
+            "no impact",
+            "minor cosmetic",
+            "moderate degradation",
+            "major feature broken",
+            "critical outage"
+          ]
+        }
+      },
+      "gold": {
+        "severity": 1
+      }
+    },
+    {
+      "id": "dc_s03",
+      "group": "score",
+      "state": {
+        "incident_report": "Exporting a large report to CSV takes 40 seconds instead of the usual 5 seconds, but it finishes and all data is correct."
+      },
+      "questions": {
+        "severity": {
+          "type": "score",
+          "instructions": "Rate incident severity on a 0-4 scale: 0 = no impact / general question, 1 = minor cosmetic issue, 2 = moderate slowness or non-blocking degradation, 3 = major feature broken for a subset of users or workaround required, 4 = complete outage, data loss or security breach. Return the level 0 to 4.",
+          "criteria": [
+            "no impact",
+            "minor cosmetic",
+            "moderate degradation",
+            "major feature broken",
+            "critical outage"
+          ]
+        }
+      },
+      "gold": {
+        "severity": 2
+      }
+    },
+    {
+      "id": "dc_s04",
+      "group": "score",
+      "state": {
+        "incident_report": "Production database is unreachable for all customers and online payments are completely down across every region."
+      },
+      "questions": {
+        "severity": {
+          "type": "score",
+          "instructions": "Rate incident severity on a 0-4 scale: 0 = no impact / general question, 1 = minor cosmetic issue, 2 = moderate slowness or non-blocking degradation, 3 = major feature broken for a subset of users or workaround required, 4 = complete outage, data loss or security breach. Return the level 0 to 4.",
+          "criteria": [
+            "no impact",
+            "minor cosmetic",
+            "moderate degradation",
+            "major feature broken",
+            "critical outage"
+          ]
+        }
+      },
+      "gold": {
+        "severity": 4
+      }
+    },
+    {
+      "id": "dc_s05",
+      "group": "score",
+      "state": {
+        "incident_report": "Checkout button throws an error for about half of mobile web users, though desktop checkout and the mobile app still work."
+      },
+      "questions": {
+        "severity": {
+          "type": "score",
+          "instructions": "Rate incident severity on a 0-4 scale: 0 = no impact / general question, 1 = minor cosmetic issue, 2 = moderate slowness or non-blocking degradation, 3 = major feature broken for a subset of users or workaround required, 4 = complete outage, data loss or security breach. Return the level 0 to 4.",
+          "criteria": [
+            "no impact",
+            "minor cosmetic",
+            "moderate degradation",
+            "major feature broken",
+            "critical outage"
+          ]
+        }
+      },
+      "gold": {
+        "severity": 3
+      }
+    },
+    {
+      "id": "dc_s06",
+      "group": "score",
+      "state": {
+        "incident_report": "One special emoji renders as an empty box on two older Android models. Buying and browsing work normally."
+      },
+      "questions": {
+        "severity": {
+          "type": "score",
+          "instructions": "Rate incident severity on a 0-4 scale: 0 = no impact / general question, 1 = minor cosmetic issue, 2 = moderate slowness or non-blocking degradation, 3 = major feature broken for a subset of users or workaround required, 4 = complete outage, data loss or security breach. Return the level 0 to 4.",
+          "criteria": [
+            "no impact",
+            "minor cosmetic",
+            "moderate degradation",
+            "major feature broken",
+            "critical outage"
+          ]
+        }
+      },
+      "gold": {
+        "severity": 1
+      }
+    },
+    {
+      "id": "dc_s07",
+      "group": "score",
+      "state": {
+        "incident_report": "API bug is blocking automated nightly sync for about 180 business accounts; they can still sync manually via CSV import."
+      },
+      "questions": {
+        "severity": {
+          "type": "score",
+          "instructions": "Rate incident severity on a 0-4 scale: 0 = no impact / general question, 1 = minor cosmetic issue, 2 = moderate slowness or non-blocking degradation, 3 = major feature broken for a subset of users or workaround required, 4 = complete outage, data loss or security breach. Return the level 0 to 4.",
+          "criteria": [
+            "no impact",
+            "minor cosmetic",
+            "moderate degradation",
+            "major feature broken",
+            "critical outage"
+          ]
+        }
+      },
+      "gold": {
+        "severity": 3
+      }
+    },
+    {
+      "id": "dc_s08",
+      "group": "score",
+      "state": {
+        "incident_report": "Product search takes around 8 seconds to return results during peak hours instead of 1 second, but all matching items are found."
+      },
+      "questions": {
+        "severity": {
+          "type": "score",
+          "instructions": "Rate incident severity on a 0-4 scale: 0 = no impact / general question, 1 = minor cosmetic issue, 2 = moderate slowness or non-blocking degradation, 3 = major feature broken for a subset of users or workaround required, 4 = complete outage, data loss or security breach. Return the level 0 to 4.",
+          "criteria": [
+            "no impact",
+            "minor cosmetic",
+            "moderate degradation",
+            "major feature broken",
+            "critical outage"
+          ]
+        }
+      },
+      "gold": {
+        "severity": 2
+      }
+    }
+  ],
+  "image_decision": [
+    {
+      "id": "di_01",
+      "group": "choice_image",
+      "image": "chart_bar.png",
+      "state": "Attached is a bar chart of regional sales.",
+      "questions": {
+        "best_region": {
+          "type": "choice",
+          "instructions": "Which region has the tallest sales bar?",
+          "criteria": {
+            "north": "North region",
+            "south": "South region",
+            "east": "East region",
+            "west": "West region"
+          }
+        }
+      },
+      "gold": {
+        "best_region": "south"
+      }
+    },
+    {
+      "id": "di_02",
+      "group": "choice_image",
+      "image": "chart_bar.png",
+      "state": "Attached is a bar chart of regional sales. A corrective audit targets the lowest-performing region.",
+      "questions": {
+        "audit_target": {
+          "type": "choice",
+          "instructions": "Which region should be audited (lowest bar)?",
+          "criteria": {
+            "north": "North region",
+            "south": "South region",
+            "east": "East region",
+            "west": "West region"
+          }
+        }
+      },
+      "gold": {
+        "audit_target": "east"
+      }
+    },
+    {
+      "id": "di_03",
+      "group": "noul_image",
+      "image": "receipt.png",
+      "state": "Attached is a store receipt.",
+      "questions": {
+        "over_30": {
+          "type": "noul",
+          "instructions": "Is the receipt TOTAL amount greater than 30.00?"
+        }
+      },
+      "gold": {
+        "over_30": "yes"
+      }
+    },
+    {
+      "id": "di_04",
+      "group": "noul_image",
+      "image": "receipt.png",
+      "state": "Attached is a store receipt.",
+      "questions": {
+        "under_30": {
+          "type": "noul",
+          "instructions": "Is the receipt TOTAL amount less than 30.00?"
+        }
+      },
+      "gold": {
+        "under_30": "no"
+      }
+    },
+    {
+      "id": "di_05",
+      "group": "choice_image",
+      "image": "ui_form.png",
+      "state": "Attached is a screenshot of a notification settings screen. The user wants email alerts turned OFF.",
+      "questions": {
+        "next_action": {
+          "type": "choice",
+          "instructions": "Based on the current toggle state in the screenshot, what is the next tap action to achieve the user's goal?",
+          "criteria": {
+            "tap_email_toggle": "Tap the Email alerts toggle to change its state",
+            "tap_save_only": "Do not touch toggles; just tap Save now",
+            "tap_sms_toggle": "Tap the SMS alerts toggle instead"
+          }
+        }
+      },
+      "gold": {
+        "next_action": "tap_email_toggle"
+      }
+    },
+    {
+      "id": "di_06",
+      "group": "noul_image",
+      "image": "ui_form.png",
+      "state": "Attached is a screenshot of a notification settings screen.",
+      "questions": {
+        "sms_on": {
+          "type": "noul",
+          "instructions": "Is the SMS alerts toggle currently ON (enabled)?"
+        }
+      },
+      "gold": {
+        "sms_on": "no"
+      }
+    }
+  ]
+}

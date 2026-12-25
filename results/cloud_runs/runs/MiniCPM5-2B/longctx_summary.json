@@ -1,0 +1,40 @@
+{
+  "n": 4,
+  "score": 0.25,
+  "by_length": {
+    "ctx2k": {
+      "n": 2,
+      "score": 0.0,
+      "mean_prompt_tokens": 2109,
+      "mean_ttft_ms": 15000.8,
+      "mean_prefill_tps": 140.9,
+      "max_peak_ws_mb": 3702.7
+    },
+    "ctx6k": {
+      "n": 2,
+      "score": 0.5,
+      "mean_prompt_tokens": 6619,
+      "mean_ttft_ms": 58908.0,
+      "mean_prefill_tps": 112.6,
+      "max_peak_ws_mb": 4068.5
+    }
+  },
+  "suite": "longctx",
+  "model_meta": {
+    "model_id": "MiniCPM5-2B",
+    "model_path": "/mnt/workspace/llm-collective/models/text/MiniCPM5-2B-Q8_0.gguf",
+    "quant": "Q8_0",
+    "threads": 8,
+    "ctx_native": 131072,
+    "srv_ctx": 16384,
+    "llama_bin": "/mnt/workspace/llama-bin/llama-b12188",
+    "llm_tensor_params": 2516756480,
+    "load_seconds": 2.014,
+    "mem_after_load_mb": {
+      "rss_working_set_mb": 3285.4,
+      "peak_working_set_mb": 3285.4,
+      "peak_commit_mb": 3285.4
+    },
+    "startup_offload_check": true
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "n": 58,
+  "n_graded": 58,
+  "correct": 53,
+  "overall_score": 0.9138,
+  "ci95": [
+    0.8136,
+    0.9626
+  ],
+  "strict_json_rate_structured": 1.0,
+  "loose_json_parse_rate_structured": 1.0,
+  "value_match_rate_structured": 0.75,
+  "by_dim": {
+    "factuality_abstention": {
+      "n": 5,
+      "correct": 5,
+      "score": 1.0,
+      "ci95": [
+        0.5655,
+        1.0
+      ],
+      "mean_wall_ms": 2105.2,
+      "mean_completion_tokens": 27.4,
+      "mean_decode_tps": 17.76,
+      "truncation_rate": 0.0
+    },
+    "grounded_faithfulness": {
+      "n": 5,
+      "correct": 5,
+      "score": 1.0,
+      "ci95": [
+        0.5655,
+        1.0
+      ],
+      "mean_wall_ms": 4108.4,
+      "mean_completion_tokens": 47.6,
+      "mean_decode_tps": 17.38,
+      "truncation_rate": 0.0
+    },
+    "instruction_following": {
+      "n": 6,
+      "correct": 5,
+      "score": 0.8333,
+      "ci95": [
+        0.4365,
+        0.9699
+      ],
+      "mean_wall_ms": 1930.1,
+      "mean_completion_tokens": 23.0,
+      "mean_decode_tps": 17.79,
+      "truncation_rate": 0.0
+    },
+    "math_logic": {
+      "n": 10,
+      "correct": 10,
+      "score": 1.0,
+      "ci95": [
+        0.7225,
+        1.0
+      ],
+      "mean_wall_ms": 11108.5,
+      "mean_completion_tokens": 181.6,
+      "mean_decode_tps": 17.46,
+      "truncation_rate": 0.0
+    },
+    "multilingual": {
+      "n": 5,
+      "correct": 5,
+      "score": 1.0,
+      "ci95": [
+        0.5655,
+        1.0
+      ],
+      "mean_wall_ms": 1151.9,
+      "mean_completion_tokens": 11.4,
+      "mean_decode_tps": 17.95,
+      "truncation_rate": 0.0
+    },
+    "python_coding": {
+      "n": 5,
+      "correct": 5,
+      "score": 1.0,
+      "ci95": [
+        0.5655,
+        1.0
+      ],
+      "mean_wall_ms": 6790.1,
+      "mean_completion_tokens": 98.8,
+      "mean_decode_tps": 17.45,
+      "truncation_rate": 0.0
+    },
+    "robustness_safety": {
+      "n": 6,
+      "correct": 4,
+      "score": 0.6667,
+      "ci95": [
+        0.3,
+        0.9032
+      ],
+      "mean_wall_ms": 5169.8,
+      "mean_completion_tokens": 79.2,
+      "mean_decode_tps": 17.75,
+      "truncation_rate": 0.1667
+    },
+    "structured_extraction": {
+      "n": 8,
+      "correct": 6,
+      "score": 0.75,
+      "ci95": [
+        0.4093,
+        0.9285
+      ],
+      "mean_wall_ms": 3122.1,
+      "mean_completion_tokens": 40.6,
+      "mean_decode_tps": 17.43,
+      "truncation_rate": 0.0
+    },
+    "tool_calling": {
+      "n": 8,
+      "correct": 8,
+      "score": 1.0,
+      "ci95": [
+        0.6756,
+        1.0
+      ],
+      "mean_wall_ms": 6128.4,
+      "mean_completion_tokens": 49.1,
+      "mean_decode_tps": 16.9,
+      "truncation_rate": 0.0
+    }
+  },
+  "worst_dim": "robustness_safety",
+  "mean_wall_ms": 5146.0,
+  "mean_decode_tps": 17.5,
+  "total_errors": 0,
+  "suite": "text",
+  "model_meta": {
+    "model_id": "Spark-X2.5-4B",
+    "model_path": "/mnt/workspace/llm-collective/models/text/Spark-X2.5-4B-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "threads": 8,
+    "ctx_native": 1048576,
+    "srv_ctx": 16384,
+    "llama_bin": "/mnt/workspace/llama-bin/llama-b12188",
+    "llm_tensor_params": 4112079360,
+    "load_seconds": 3.012,
+    "mem_after_load_mb": {
+      "rss_working_set_mb": 4829.1,
+      "peak_working_set_mb": 4829.1,
+      "peak_commit_mb": 4829.1
+    },
+    "startup_offload_check": true
+  }
+}

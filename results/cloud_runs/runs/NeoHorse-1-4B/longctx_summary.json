@@ -1,0 +1,40 @@
+{
+  "n": 4,
+  "score": 0.25,
+  "by_length": {
+    "ctx2k": {
+      "n": 2,
+      "score": 0.0,
+      "mean_prompt_tokens": 2502,
+      "mean_ttft_ms": 22891.4,
+      "mean_prefill_tps": 109.6,
+      "max_peak_ws_mb": 10746.5
+    },
+    "ctx6k": {
+      "n": 2,
+      "score": 0.5,
+      "mean_prompt_tokens": 7894,
+      "mean_ttft_ms": 80423.8,
+      "mean_prefill_tps": 98.3,
+      "max_peak_ws_mb": 11380.7
+    }
+  },
+  "suite": "longctx",
+  "model_meta": {
+    "model_id": "NeoHorse-1-4B",
+    "model_path": "/mnt/workspace/llm-collective/models/text/NeoHorse-1-4B-Q4_K_M.gguf",
+    "quant": "Q4_K_M",
+    "threads": 8,
+    "ctx_native": 262144,
+    "srv_ctx": 16384,
+    "llama_bin": "/mnt/workspace/llama-bin/llama-b12188",
+    "llm_tensor_params": 4205751296,
+    "load_seconds": 6.021,
+    "mem_after_load_mb": {
+      "rss_working_set_mb": 4826.2,
+      "peak_working_set_mb": 4826.2,
+      "peak_commit_mb": 4826.2
+    },
+    "startup_offload_check": true
+  }
+}

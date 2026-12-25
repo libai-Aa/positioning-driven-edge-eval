@@ -1,0 +1,26 @@
+# Secrets / session state (NEVER commit)
+.ms_token
+.agent_key
+.ms_cookies.json
+browser_profile_ms/
+.venv-ms/
+*.pem
+*.key
+
+# Large binary weights / local-only artifacts
+*.gguf
+*.gguf.part
+*.tar.gz
+!modelscope_bundle.zip
+
+# Python / OS noise
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Local machine smoke / discarded runs (NOT part of reported cloud results)
+results/_discarded_local_cpu_partial_runs/
+results/smoke_*.log
+results/b12188_*.log
+results/ms_*.png

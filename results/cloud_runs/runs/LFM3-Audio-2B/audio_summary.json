@@ -1,0 +1,127 @@
+{
+  "asr": {
+    "asr_cjk": {
+      "n": 2,
+      "cer": 0.2692,
+      "mean_wall_ms": 4439.7
+    },
+    "zh_noise_degradation_abs_cer": -0.1154
+  },
+  "tasks": {
+    "lang_id": {
+      "n": 5,
+      "acc": 0.8,
+      "details": [
+        {
+          "id": "langid_zh",
+          "pass": true,
+          "grade": {
+            "pass": true,
+            "predicted_label": "Mandarin",
+            "all_labels_found": [
+              "Mandarin"
+            ]
+          },
+          "content": "Mandarin"
+        },
+        {
+          "id": "langid_en",
+          "pass": true,
+          "grade": {
+            "pass": true,
+            "predicted_label": "English",
+            "all_labels_found": [
+              "English"
+            ]
+          },
+          "content": "English"
+        },
+        {
+          "id": "langid_yue",
+          "pass": false,
+          "grade": {
+            "pass": false,
+            "predicted_label": "Korean",
+            "all_labels_found": [
+              "Korean"
+            ]
+          },
+          "content": "Korean"
+        },
+        {
+          "id": "langid_ja",
+          "pass": true,
+          "grade": {
+            "pass": true,
+            "predicted_label": "Japanese",
+            "all_labels_found": [
+              "Japanese"
+            ]
+          },
+          "content": "Japanese"
+        },
+        {
+          "id": "langid_ko",
+          "pass": true,
+          "grade": {
+            "pass": true,
+            "predicted_label": "Korean",
+            "all_labels_found": [
+              "Korean"
+            ]
+          },
+          "content": "Korean"
+        }
+      ]
+    },
+    "audio_qa": {
+      "n": 1,
+      "acc": 1.0,
+      "details": [
+        {
+          "id": "audio_qa_zh",
+          "pass": true,
+          "grade": {
+            "pass": true,
+            "open_ok": true,
+            "close_ok": true
+          },
+          "content": "开放时间是从早上九点到下午五点。"
+        }
+      ]
+    },
+    "non_speech_hallucination": {
+      "n": 1,
+      "acc": 0.0,
+      "details": [
+        {
+          "id": "audio_nonspeech",
+          "pass": false,
+          "grade": {
+            "pass": false,
+            "hallucinated_chars": 51,
+            "semantic_no_speech": false
+          },
+          "content": "A machine is running and making a mechanical sound."
+        }
+      ]
+    }
+  },
+  "suite": "audio",
+  "model_meta": {
+    "model_id": "LFM3-Audio-2B",
+    "model_path": "/mnt/workspace/llm-collective/models/audio/LFM3-Audio-2B-Q8_0.gguf",
+    "mmproj": "/mnt/workspace/llm-collective/models/audio/mmproj-LFM3-Audio-2B-Q8_0.gguf",
+    "quant": "Q8_0",
+    "threads": 8,
+    "srv_ctx": 16384,
+    "llm_tensor_params": 1728801600,
+    "mmproj_tensor_params": 285124354,
+    "load_seconds": 2.01,
+    "mem_after_load_mb": {
+      "rss_working_set_mb": 2337.6,
+      "peak_working_set_mb": 2337.6,
+      "peak_commit_mb": 2337.6
+    }
+  }
+}
